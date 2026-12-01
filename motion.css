@@ -1,0 +1,27 @@
+/* معرفتي — Motion system: restrained, responsive and accessible */
+:root{--motion-ease:cubic-bezier(.22,.8,.25,1);--motion-fast:180ms;--motion-med:420ms}
+html{scroll-behavior:smooth}
+body{animation:mf-page-in .48s var(--motion-ease) both}
+@keyframes mf-page-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+body.mf-leaving{opacity:0;transform:translateY(-5px);transition:opacity .18s ease,transform .18s ease}
+.mf-reveal{opacity:0;transform:translateY(16px);transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease)}
+.mf-reveal.mf-visible{opacity:1;transform:none}
+/* FLIP/layout motion for grids and lists */
+.motion-layout>*{transition:transform .38s var(--motion-ease),opacity .25s ease;will-change:transform}
+.motion-layout .mf-enter{animation:mf-enter .42s var(--motion-ease) both}
+@keyframes mf-enter{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+/* Sliding pill indicator */
+.mf-pill-host{position:relative;isolation:isolate}
+.mf-nav-pill{position:absolute;z-index:0;top:0;right:0;height:100%;width:0;border-radius:999px;background:color-mix(in srgb,var(--accent,var(--green,#4b1f66)) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent,var(--green,#4b1f66)) 18%,transparent);pointer-events:none;opacity:0;transition:transform .34s var(--motion-ease),width .34s var(--motion-ease),opacity .2s ease}
+.mf-pill-host>*:not(.mf-nav-pill){position:relative;z-index:1}
+.mf-pill-host .mf-active{color:var(--accent,var(--green,#4b1f66))!important}
+/* Buttons/cards have tactile but subtle motion */
+button,a.button,.btn,.opt,.project-card,.card,.lesson,.vid{transition-property:transform,box-shadow,border-color,background-color;transition-duration:.24s;transition-timing-function:var(--motion-ease)}
+button:active,a.button:active,.btn:active{transform:scale(.975)}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--accent,var(--green,#4b1f66)) 55%,transparent);outline-offset:3px}
+/* Toast + undo */
+.mf-toast{position:fixed;z-index:9999;bottom:24px;left:50%;transform:translate(-50%,18px);display:flex;align-items:center;gap:14px;max-width:min(92vw,480px);padding:11px 14px 11px 11px;border:1px solid color-mix(in srgb,var(--accent,var(--green,#4b1f66)) 25%,transparent);border-radius:15px;background:var(--panel2,#fff);color:var(--text,#24103a);box-shadow:0 14px 42px #0002;font-family:inherit;font-size:13px;font-weight:700;line-height:1.5;opacity:0;transition:opacity .25s ease,transform .3s var(--motion-ease)}
+.mf-toast.mf-show{opacity:1;transform:translate(-50%,0)}
+.mf-toast button{border:0;border-radius:9px;padding:7px 12px;background:var(--green,#4b1f66);color:var(--on-green,#fff);font:inherit;cursor:pointer;white-space:nowrap}
+.mf-toast .mf-close{background:transparent;color:var(--muted,#6b5a82);padding:4px 7px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.mf-reveal{opacity:1;transform:none}body{animation:none}}

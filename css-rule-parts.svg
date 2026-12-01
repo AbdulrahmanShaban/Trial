@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="أجزاء قاعدة CSS">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#eef7ff"/><stop offset="1" stop-color="#f0fff7"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#163b64" flood-opacity=".12"/></filter></defs>
+<rect width="1200" height="420" rx="30" fill="url(#bg)"/>
+<g font-family="Cairo,Arial,sans-serif" text-anchor="middle">
+<rect x="65" y="75" width="1070" height="260" rx="24" fill="#fff" stroke="#d4e6f5" stroke-width="2" filter="url(#s)"/>
+<rect x="110" y="125" width="980" height="160" rx="18" fill="#142c45"/>
+<text x="600" y="175" font-size="32" font-weight="700" fill="#9dc9ff">h1</text><text x="600" y="215" font-size="28" fill="#fff">{</text>
+<text x="600" y="252" font-size="29" fill="#64e1cb">color: <tspan fill="#f5c66c">brown</tspan>;</text><text x="600" y="278" font-size="28" fill="#fff">}</text>
+<path d="M260 295 V355 H260" fill="none" stroke="#1d7dd6" stroke-width="4"/><path d="M600 295 V355" fill="none" stroke="#08a879" stroke-width="4"/><path d="M930 295 V355" fill="none" stroke="#e3a72f" stroke-width="4"/>
+<rect x="95" y="350" width="330" height="55" rx="16" fill="#dceeff" stroke="#93c9f7"/><text x="260" y="385" font-size="25" font-weight="700" fill="#145b9b">المحدد Selector</text>
+<rect x="435" y="350" width="330" height="55" rx="16" fill="#dcf8ed" stroke="#8de0bf"/><text x="600" y="385" font-size="25" font-weight="700" fill="#087b56">الخاصية Property</text>
+<rect x="775" y="350" width="330" height="55" rx="16" fill="#fff2d6" stroke="#f2d18b"/><text x="940" y="385" font-size="25" font-weight="700" fill="#9a6810">القيمة Value</text>
+</g></svg>
